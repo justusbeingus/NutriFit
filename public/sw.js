@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nutrifast-v1';
+const CACHE_NAME = 'nutrifit-v1';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',

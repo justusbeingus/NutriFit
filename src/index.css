@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 /* ============================================
-   NutriFast Design System — Tailwind CSS v4
+   NutriFit Design System — Tailwind CSS v4
    ============================================ */
 
 @theme {
-  /* Colors — Material Design 3 NutriFast Palette */
+  /* Colors — Material Design 3 NutriFit Palette */
   --color-inverse-surface: #2a313d;
   --color-surface-container-low: #f0f3ff;
   --color-secondary-container: #fea619;

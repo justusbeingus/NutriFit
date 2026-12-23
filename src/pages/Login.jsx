@@ -10,7 +10,7 @@ export const Login = () => {
         <div className="w-16 h-16 bg-primary-container/20 rounded-2xl flex items-center justify-center mx-auto mb-md">
           <span className="material-symbols-outlined text-[36px] text-primary">nutrition</span>
         </div>
-        <h1 className="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold">NutriFast</h1>
+        <h1 className="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold">NutriFit</h1>
         <p className="font-body-md text-body-md text-on-surface-variant mt-xs">
           Clean nutrition and workouts, logged in under 10 seconds.
         </p>
@@ -18,7 +18,7 @@ export const Login = () => {
 
       <div className="bg-surface-container-lowest rounded-[24px] p-lg shadow-soft border border-surface-container-high/40 text-center">
         <h2 className="font-headline-md text-headline-md text-on-surface mb-xs">
-          Welcome to NutriFast
+          Welcome to NutriFit
         </h2>
         <p className="font-body-md text-body-md text-on-surface-variant mb-lg">
           Sign in to safely store your goals and daily meal logs in the cloud.

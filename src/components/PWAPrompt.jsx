@@ -10,7 +10,7 @@ export const PWAPrompt = () => {
 
     if (isIOS && !isStandalone) {
       // Show prompt if user hasn't dismissed it this session
-      const dismissed = sessionStorage.getItem("nutrifast_pwa_dismissed");
+      const dismissed = sessionStorage.getItem("nutrifit_pwa_dismissed");
       if (!dismissed) {
         setShowPrompt(true);
       }
@@ -18,7 +18,7 @@ export const PWAPrompt = () => {
   }, []);
 
   const handleDismiss = () => {
-    sessionStorage.setItem("nutrifast_pwa_dismissed", "true");
+    sessionStorage.setItem("nutrifit_pwa_dismissed", "true");
     setShowPrompt(false);
   };
 
@@ -31,7 +31,7 @@ export const PWAPrompt = () => {
           <span className="material-symbols-outlined text-[24px]">install_mobile</span>
         </div>
         <div className="flex-1">
-          <h3 className="font-label-md text-label-md font-bold text-on-surface">Install NutriFast on iPhone</h3>
+          <h3 className="font-label-md text-label-md font-bold text-on-surface">Install NutriFit on iPhone</h3>
           <p className="font-caption text-caption text-on-surface-variant mt-xs">
             Add this app to your Home Screen for a full-screen, native experience:
           </p>

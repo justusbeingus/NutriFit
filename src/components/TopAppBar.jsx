@@ -71,7 +71,7 @@ export const TopAppBar = ({ onTitleClick, onNavigate }) => {
           onClick={onTitleClick}
           className="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim cursor-pointer select-none"
         >
-          NutriFast
+          NutriFit
         </h1>
         {/* Placeholder for symmetry to keep title perfectly centered */}
         <div className="w-8 h-8"></div>

@@ -25,7 +25,7 @@ function MainAppContent() {
           sync
         </span>
         <p className="mt-md font-body-lg text-body-lg text-on-surface-variant font-medium">
-          Loading NutriFast...
+          Loading NutriFit...
         </p>
       </div>
     );

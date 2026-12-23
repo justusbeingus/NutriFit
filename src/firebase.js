@@ -33,7 +33,7 @@ if (isFirebaseConfigured) {
   }
 } else {
   console.warn(
-    "Firebase environment variables are missing. NutriFast is running in local-first mock mode. " +
+    "Firebase environment variables are missing. NutriFit is running in local-first mock mode. " +
     "Fill in VITE_FIREBASE_* parameters in .env to connect to your live backend database."
   );
 }
